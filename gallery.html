@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMOS PRINTWORKS | Gallery</title>
+  <meta name="description" content="Explore AMOS PRINTWORKS gallery showcasing printing, packaging, and branding works. Shama Junction, Ghana.">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <style>
+    :root {
+      --blue: #0033cc;
+      --red: #e10600;
+      --white: #ffffff;
+      --gray: #f5f6fa;
+      --dark: #222;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--white);
+      background: url('printer1.jpg') center/cover no-repeat fixed;
+      background-attachment: fixed;
+    }
+
+    /* Header */
+    header {
+      background: var(--white);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 2rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.6rem;
+      color: var(--blue);
+      text-transform: uppercase;
+    }
+
+    .brand span { color: var(--red); }
+
+    .brand img {
+      height: 40px;
+      width: auto;
+      border-radius: 6px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: var(--blue);
+      font-weight: 600;
+    }
+
+    nav ul li a:hover { color: var(--red); }
+
+    /* Hamburger menu */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .hamburger span {
+      height: 3px;
+      width: 25px;
+      background: var(--blue);
+      margin: 4px 0;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: var(--white);
+        flex-direction: column;
+        width: 200px;
+        text-align: right;
+        padding: 1rem;
+        display: none;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      }
+
+      nav ul.show {
+        display: flex;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+    }
+
+    /* Hero */
+    .hero {
+      background: rgba(0, 0, 80, 0.7);
+      text-align: center;
+      padding: 6rem 1rem;
+      backdrop-filter: blur(4px);
+    }
+
+    .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+
+    /* Gallery Section */
+    .gallery-section {
+      background: rgba(255,255,255,0.08);
+      padding: 5rem 1rem;
+      text-align: center;
+      backdrop-filter: blur(5px);
+    }
+
+    .gallery-section h2 {
+      color: var(--white);
+      font-size: 1.8rem;
+      margin-bottom: 2rem;
+      text-transform: uppercase;
+      border-bottom: 2px solid var(--red);
+      display: inline-block;
+      padding-bottom: 0.5rem;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      max-width: 1100px;
+      margin: 2rem auto 0;
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 12px;
+      border: 3px solid rgba(255,255,255,0.2);
+      transition: transform 0.3s, border-color 0.3s;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.03);
+      border-color: var(--blue);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      display: block;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+
+    .order-btn {
+      position: absolute;
+      bottom: -60px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--blue);
+      color: var(--white);
+      border: none;
+      padding: 0.6rem 1.4rem;
+      font-weight: 600;
+      border-radius: 50px;
+      text-decoration: none;
+      opacity: 0;
+      transition: all 0.3s ease;
+    }
+
+    .gallery-item:hover .order-btn {
+      bottom: 15px;
+      opacity: 1;
+    }
+
+    .order-btn:hover { background: var(--red); }
+
+    /* Floating WhatsApp Button */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background-color: var(--blue);
+      color: var(--white);
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      text-align: center;
+      font-size: 28px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.3s;
+    }
+
+    .whatsapp-float:hover { background-color: var(--red); }
+
+    /* Footer */
+    footer {
+      background: rgba(0, 0, 100, 0.9);
+      color: var(--white);
+      padding: 3rem 1rem;
+      backdrop-filter: blur(4px);
+    }
+
+    .footer-container {
+      max-width: 1100px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .footer-contact ul { list-style: none; margin-left: 60px; }
+    .footer-contact li { margin-bottom: 0.75rem; font-size: 0.95rem; }
+    .footer-contact i { margin-right: 8px; color: var(--red); }
+
+    .footer-bottom {
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <div class="brand">
+        <img src="amos1.png" alt="AMOS PRINTWORKS Logo">
+        <span>AMOS</span> PRINTWORKS
+      </div>
+
+      <!-- Hamburger -->
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <nav>
+        <ul id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="printing.html">Printing</a></li>
+          <li><a href="packaging.html">Packaging</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Our Works — Gallery</h1>
+    <p>Explore our printing, packaging, and branding projects for individuals and businesses.</p>
+  </section>
+
+  <!-- AMOS PRINTWORKS GALLERY -->
+  <section class="gallery-section">
+    <h2>AMOS PRINTWORKS</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item"><img src="banner5.png" alt=""><a href="https://wa.me/233548811716?text=I%20want%20to%20order%20this%20AMOS%20PRINTWORKS%20design." class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="banner6.png" alt=""><a href="https://wa.me/233548811716?text=I%20want%20to%20order%20this%20AMOS%20PRINTWORKS%20design." class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="books1.jpg" alt=""><a href="https://wa.me/233548811716?text=I%20want%20to%20order%20this%20AMOS%20PRINTWORKS%20design." class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="shirtnice1.jpg" alt=""><a href="https://wa.me/233548811716?text=I%20want%20to%20order%20this%20AMOS%20PRINTWORKS%20design." class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="shirtnice.jpg" alt=""><a href="https://wa.me/233548811716?text=I%20want%20to%20order%20this%20AMOS%20PRINTWORKS%20design." class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="jersey.jpg" alt=""><a href="https://wa.me/233548811716?text=I%20want%20to%20order%20this%20AMOS%20PRINTWORKS%20design." class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="weddinginvitebanner.png" alt=""><a href="https://wa.me/233548811716?text=I%20want%20to%20order%20this%20AMOS%20PRINTWORKS%20design." class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="shirtbranding1.jpg" alt=""><a href="https://wa.me/233548811716?text=I%20want%20to%20order%20this%20AMOS%20PRINTWORKS%20design." class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="weddinginvite2.jpg" alt=""><a href="https://wa.me/233548811716?text=I%20want%20to%20order%20this%20AMOS%20PRINTWORKS%20design." class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="weddinginvite3.jpg" alt=""><a href="https://wa.me/233548811716?text=I%20want%20to%20order%20this%20AMOS%20PRINTWORKS%20design." class="order-btn">Send Order</a></div>
+    </div>
+  </section>
+
+  <!-- BELLINS CREATIONS GALLERY -->
+  <section class="gallery-section">
+    <h2>BELLINS CREATIONS</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item"><img src="packagebix1.jpg" alt=""><a href="https://wa.me/233548811716?text=I%20want%20to%20order%20this%20BELLINS%20CREATIONS%20item." class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="pizzabox.jpg" alt=""><a href="https://wa.me/233548811716?text=I%20want%20to%20order%20this%20BELLINS%20CREATIONS%20item." class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="bottle1.jpg" alt=""><a href="https://wa.me/233548811716?text=I%20want%20to%20order%20this%20BELLINS%20CREATIONS%20item." class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="packagebox2.jpg" alt=""><a href="https://wa.me/233548811716?text=I%20want%20to%20order%20this%20BELLINS%20CREATIONS%20item." class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="mug2.png" alt=""><a href="https://wa.me/233548811716?text=I%20want%20to%20order%20this%20BELLINS%20CREATIONS%20item." class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="souvenir1.jpg" alt=""><a href="https://wa.me/233548811716?text=I%20want%20to%20order%20this%20BELLINS%20CREATIONS%20item." class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="mug1 (1).png" alt=""><a href="https://wa.me/233548811716?text=I%20want%20to%20order%20this%20BELLINS%20CREATIONS%20item." class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="souvenirs2.jpg" alt=""><a href="https://wa.me/233548811716?text=I%20want%20to%20order%20this%20BELLINS%20CREATIONS%20item." class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="paperbag1.jpg" alt=""><a href="https://wa.me/233548811716?text=I%20want%20to%20order%20this%20BELLINS%20CREATIONS%20item." class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="souvenirs3.jpg" alt=""><a href="https://wa.me/233548811716?text=I%20want%20to%20order%20this%20BELLINS%20CREATIONS%20item." class="order-btn">Send Order</a></div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h3><span>AMOS</span> PRINTWORKS</h3>
+        <p>Shama Junction, Ghana — trusted partner for printing and branding.</p>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <ul>
+          <li><i class="fa fa-map-marker-alt"></i>Shama Junction, Ghana</li>
+          <li><i class="fa fa-phone"></i>0548811716 / 0207272519</li>
+          <li><i class="fa fa-envelope"></i>info@amosprintworks.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2025 AMOS PRINTWORKS. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/233548811716?text=Hello%20AMOS%20PRINTWORKS!%20I%20need%20assistance%20with%20my%20order." 
+     class="whatsapp-float" 
+     target="_blank" 
+     title="Chat with us on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Script for hamburger -->
+  <script>
+    function toggleMenu() {
+      document.getElementById('nav-links').classList.toggle('show');
+    }
+  </script>
+
+</body>
+</html>

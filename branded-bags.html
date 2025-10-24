@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Branded Bags | AMOS PRINTWORKS</title>
+  <meta name="description" content="Custom branded paper and fabric bags by AMOS PRINTWORKS — stylish, durable and perfect for business promotions.">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <style>
+    :root { --blue:#0033cc; --red:#e10600; --white:#fff; }
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:'Poppins',sans-serif;color:var(--white);background:url('printer1.jpg')center/cover fixed;}
+    header{background:var(--white);box-shadow:0 2px 6px rgba(0,0,0,0.2);position:sticky;top:0;z-index:999;}
+    .nav-container{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:1rem 2rem;}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.6rem;color:var(--blue);text-transform:uppercase;}
+    .brand span{color:var(--red);} 
+    .brand img{height:40px;border-radius:6px;}
+    nav ul{list-style:none;display:flex;gap:1.5rem;}
+    nav ul li a{text-decoration:none;color:var(--blue);font-weight:600;}
+    nav ul li a:hover{color:var(--red);}
+
+    /* Hamburger Menu */
+    .menu-toggle {
+      display: none;
+      font-size: 1.8rem;
+      cursor: pointer;
+      color: var(--blue);
+    }
+    @media (max-width: 768px) {
+      nav ul {
+        display: none;
+        flex-direction: column;
+        background: var(--white);
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+        padding: 1rem;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      }
+      nav ul.active { display: flex; }
+      .menu-toggle { display: block; }
+    }
+
+    .hero{text-align:center;padding:5rem 1rem;background:rgba(0,0,80,0.7);backdrop-filter:blur(5px);}
+    .hero h1{font-size:2.3rem;margin-bottom:1rem;}
+    .hero p{max-width:700px;margin:auto;color:#ddd;}
+    .gallery-section{padding:3rem 1rem;background:rgba(255,255,255,0.05);backdrop-filter:blur(5px);}
+    .gallery-group{text-align:center;margin-bottom:4rem;}
+    .gallery-group h2{font-size:1.8rem;color:var(--white);border-bottom:2px solid var(--blue);display:inline-block;margin-bottom:1.5rem;}
+    .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;max-width:1100px;margin:auto;}
+    .gallery-item{background:rgba(255,255,255,0.08);padding:1rem;border-radius:10px;transition:.3s;}
+    .gallery-item:hover{background:rgba(0,51,204,0.85);transform:translateY(-5px);}
+    .gallery-item img{width:100%;height:200px;object-fit:cover;border-radius:10px;}
+    .order-btn{display:inline-block;margin-top:.6rem;background:var(--blue);color:var(--white);padding:.5rem 1rem;border-radius:6px;text-decoration:none;}
+    .order-btn:hover{background:var(--red);}
+    footer{background:rgba(0,0,100,0.9);color:var(--white);padding:3rem 1rem;backdrop-filter:blur(4px);}
+    .footer-container{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem;}
+    .footer-contact ul{list-style:none;margin-left:60px;} 
+    .footer-contact li{margin-bottom:.75rem;font-size:.95rem;}
+    .footer-contact i{margin-right:8px;color:var(--red);} 
+    .footer-bottom{text-align:center;margin-top:2rem;font-size:.9rem;}
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <div class="brand"><img src="amos1.png" alt=""><span>AMOS</span> PRINTWORKS</div>
+      <i class="fas fa-bars menu-toggle" id="menu-toggle"></i>
+      <nav>
+        <ul id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="printing.html">Printing</a></li>
+          <li><a href="packaging.html">Packaging</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Branded Bags</h1>
+    <p>Durable and stylish paper and fabric bags customized to showcase your brand identity.</p>
+  </section>
+
+  <section class="gallery-section">
+    <!-- Group 1 -->
+    <div class="gallery-group">
+      <h2>Corporate & Retail Bags</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="giftbag1.jpg" alt=""><a href="https://wa.me/233547271716?text=Order%20Corporate%20Bag%201" class="order-btn">Send Order</a></div>
+        <div class="gallery-item"><img src="packagebix1.jpg" alt=""><a href="https://wa.me/233547271716?text=Order%20Corporate%20Bag%202" class="order-btn">Send Order</a></div>
+        <div class="gallery-item"><img src="paperbag1.jpg" alt=""><a href="https://wa.me/233547271716?text=Order%20Corporate%20Bag%203" class="order-btn">Send Order</a></div>
+      </div>
+    </div>
+
+    <!-- Group 2 -->
+    <div class="gallery-group">
+      <h2>Gift & Souvenir Bags</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="giftbox3.jpg" alt=""><a href="https://wa.me/233547271716?text=Order%20Gift%20Bag%201" class="order-btn">Send Order</a></div>
+        <div class="gallery-item"><img src="giftbox4.jpg" alt=""><a href="https://wa.me/233547271716?text=Order%20Gift%20Bag%202" class="order-btn">Send Order</a></div>
+        <div class="gallery-item"><img src="pizzabox.jpg" alt=""><a href="https://wa.me/233547271716?text=Order%20Gift%20Bag%203" class="order-btn">Send Order</a></div>
+      </div>
+    </div>
+
+    <!-- Group 3 -->
+    <div class="gallery-group">
+      <h2>Event & Promotional Bags</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="pizzabox2.jpg" alt=""><a href="https://wa.me/233547271716?text=Order%20Event%20Bag%201" class="order-btn">Send Order</a></div>
+        <div class="gallery-item"><img src="packagebix1.jpg" alt=""><a href="https://wa.me/233547271716?text=Order%20Event%20Bag%202" class="order-btn">Send Order</a></div>
+        <div class="gallery-item"><img src="souvenirs3.jpg" alt=""><a href="https://wa.me/233547271716?text=Order%20Event%20Bag%203" class="order-btn">Send Order</a></div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="footer-container">
+      <div><h3><span>AMOS</span> PRINTWORKS</h3><p>High-quality branded packaging and printing services in Ghana.</p></div>
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <ul>
+          <li><i class="fa fa-map-marker-alt"></i>Shama Junction, Ghana</li>
+          <li><i class="fa fa-phone"></i>0548811716 / 0207272519</li>
+          <li><i class="fa fa-envelope"></i>info@amosprintworks.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2025 AMOS PRINTWORKS. All rights reserved.</div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>

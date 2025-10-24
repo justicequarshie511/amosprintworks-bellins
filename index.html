@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMOS PRINTWORKS | Printing & Packaging</title>
+  <meta name="description" content="AMOS PRINTWORKS - Professional printing, packaging, and branding services in Shama Junction, Ghana." />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <style>
+    :root {
+      --blue: #0033cc;
+      --red: #e10600;
+      --white: #ffffff;
+      --gray: #f5f6fa;
+      --dark: #222;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--white);
+      background: url('printer1.jpg') center/cover no-repeat fixed;
+      background-attachment: fixed;
+      overflow-x: hidden;
+    }
+
+    /* ===== Header ===== */
+    header {
+      background: var(--white);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 2rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.6rem;
+      color: var(--blue);
+      text-transform: uppercase;
+    }
+
+    .brand span {
+      color: var(--red);
+    }
+
+    .brand img {
+      height: 40px;
+      width: auto;
+      object-fit: contain;
+      border-radius: 6px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: var(--blue);
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: var(--red);
+    }
+
+    /* ===== Mobile Toggle ===== */
+    .menu-toggle {
+      display: none;
+      font-size: 1.5rem;
+      color: var(--blue);
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: rgba(255,255,255,0.98);
+        width: 100%;
+        text-align: center;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      }
+
+      nav ul.show {
+        display: flex;
+      }
+
+      nav ul li a {
+        color: var(--blue);
+        padding: 1rem 0;
+      }
+
+      .menu-toggle {
+        display: block;
+        color: var(--blue);
+      }
+    }
+
+    /* ===== Hero ===== */
+    .hero {
+      background: rgba(0, 0, 50, 0.6);
+      text-align: center;
+      padding: 6rem 1.5rem;
+      backdrop-filter: blur(4px);
+    }
+
+    .hero h1 {
+      font-size: 2.3rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: 0 auto 2rem auto;
+      font-size: 1.1rem;
+      color: #eee;
+    }
+
+    .hero a {
+      display: inline-block;
+      background-color: var(--red);
+      color: var(--white);
+      padding: 0.75rem 2rem;
+      border-radius: 50px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .hero a:hover {
+      background-color: #b80500;
+    }
+
+    /* ===== Services ===== */
+    .services {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 5rem 1rem;
+      text-align: center;
+      backdrop-filter: blur(4px);
+    }
+
+    .services h2 {
+      color: var(--white);
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .services p {
+      color: #f0f0f0;
+      max-width: 700px;
+      margin: 0 auto 3rem;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .service-card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      padding: 2rem 1rem;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      color: #f5f5f5;
+      display: block;
+      backdrop-filter: blur(6px);
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px) scale(1.03);
+      background: rgba(0, 51, 204, 0.85);
+      color: var(--white);
+    }
+
+    .service-icon {
+      font-size: 3rem;
+      color: var(--white);
+      margin-bottom: 1rem;
+      transition: 0.3s;
+    }
+
+    .service-card:hover .service-icon {
+      transform: scale(1.2);
+    }
+
+    .service-card h3 {
+      color: var(--white);
+      margin-bottom: 0.75rem;
+      font-size: 1.3rem;
+      font-weight: 600;
+    }
+
+    .service-card p {
+      color: #ddd;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* ===== About ===== */
+    .about {
+      background: rgba(255, 255, 255, 0.05);
+      text-align: center;
+      padding: 5rem 1rem;
+      backdrop-filter: blur(4px);
+    }
+
+    .about h2 {
+      color: var(--white);
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    .about p {
+      max-width: 800px;
+      margin: 0 auto;
+      color: #ddd;
+      font-size: 1rem;
+      line-height: 1.7;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      background: rgba(0, 0, 100, 0.9);
+      color: var(--white);
+      padding: 3rem 1rem;
+      backdrop-filter: blur(4px);
+    }
+
+    .footer-container {
+      max-width: 1100px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .footer-brand h3 {
+      font-weight: 700;
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .footer-brand span {
+      color: var(--red);
+    }
+
+    .footer-brand p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .footer-contact ul {
+      list-style: none;
+      padding: 0;
+      margin-left: 60px;
+    }
+
+    .footer-contact li {
+      margin-bottom: 0.75rem;
+      font-size: 0.95rem;
+    }
+
+    .footer-contact i {
+      margin-right: 8px;
+      color: var(--red);
+    }
+
+    .footer-bottom {
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <div class="brand">
+        <img src="amos1.png" alt="AMOS PRINTWORKS Logo">
+        <span>AMOS</span> PRINTWORKS
+      </div>
+      <button class="menu-toggle" id="menu-toggle">
+        <i class="fas fa-bars"></i>
+      </button>
+      <nav>
+        <ul id="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#services">Printing</a></li>
+          <li><a href="#services">Packaging</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Your Trusted Printing & Packaging Partner</h1>
+    <p>We bring your ideas to life with premium printing, creative packaging, and branding excellence across Ghana.</p>
+    <a href="contact.html">Contact Us</a>
+  </section>
+
+  <!-- Services -->
+  <section class="services" id="services">
+    <h2>Our Services</h2>
+    <p>Explore our professional printing and packaging solutions for individuals and businesses.</p>
+
+    <div class="service-grid">
+      <a href="printing.html" class="service-card">
+        <i class="fa-solid fa-print service-icon"></i>
+        <h3>Printing Services</h3>
+        <p>From flyers and business cards to banners and brochures, we offer high-quality digital and offset printing that makes your brand stand out.</p>
+      </a>
+
+      <a href="packaging.html" class="service-card">
+        <i class="fa-solid fa-box-open service-icon"></i>
+        <h3>Bellins Creations (Packaging)</h3>
+        <p>Custom packaging, souvenirs, and branded gift items under our Bellins Creations brand — turning simple products into memorable experiences.</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <h2>Why Choose AMOS PRINTWORKS?</h2>
+    <p>
+      With years of experience in design, printing, and packaging, we combine creativity, precision, and quality to deliver results you can trust. 
+      Based in Shama Junction, Ghana, we are committed to helping individuals and businesses elevate their brand presentation.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h3><span>AMOS</span> PRINTWORKS</h3>
+        <p>
+          Professional printing and packaging company based in Shama Junction, Ghana. 
+          We deliver creativity and quality you can trust — from concept to final product.
+        </p>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <ul>
+          <li><i class="fa fa-map-marker-alt"></i>Shama Junction, Ghana</li>
+          <li><i class="fa fa-phone"></i>0548811716 / 0207272519</li>
+          <li><i class="fa fa-envelope"></i>info@amosprintworks.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      &copy; 2025 AMOS PRINTWORKS. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Mobile Menu Script -->
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+  </script>
+
+</body>
+</html>

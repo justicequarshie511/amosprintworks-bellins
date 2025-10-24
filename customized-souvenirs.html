@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customized Souvenirs | AMOS PRINTWORKS</title>
+  <meta name="description" content="Custom mugs, shirts, notebooks, pens, and corporate souvenirs by AMOS PRINTWORKS — personalized items for brands, events, and gifts.">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <style>
+    :root { --blue:#0033cc; --red:#e10600; --white:#fff; }
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:'Poppins',sans-serif;color:var(--white);background:url('printer1.jpg')center/cover fixed;}
+    
+    header{background:var(--white);box-shadow:0 2px 6px rgba(0,0,0,0.2);position:sticky;top:0;z-index:999;}
+    .nav-container{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:1rem 2rem;}
+    
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.6rem;color:var(--blue);text-transform:uppercase;}
+    .brand span{color:var(--red);} 
+    .brand img{height:40px;border-radius:6px;}
+    
+    nav ul{list-style:none;display:flex;gap:1.5rem;}
+    nav ul li a{text-decoration:none;color:var(--blue);font-weight:600;}
+    nav ul li a:hover{color:var(--red);}
+
+    /* Hamburger */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+      gap: 5px;
+    }
+    .hamburger div {
+      width: 25px;
+      height: 3px;
+      background: var(--blue);
+      border-radius: 2px;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: var(--white);
+        flex-direction: column;
+        width: 200px;
+        text-align: right;
+        padding: 1rem;
+        display: none;
+      }
+      nav ul.active {
+        display: flex;
+      }
+      .hamburger {
+        display: flex;
+      }
+    }
+
+    .hero{text-align:center;padding:5rem 1rem;background:rgba(0,0,80,0.7);backdrop-filter:blur(5px);}
+    .hero h1{font-size:2.3rem;margin-bottom:1rem;}
+    .hero p{max-width:700px;margin:auto;color:#ddd;}
+
+    .gallery-section{padding:3rem 1rem;background:rgba(255,255,255,0.05);backdrop-filter:blur(5px);}
+    .gallery-group{text-align:center;margin-bottom:4rem;}
+    .gallery-group h2{font-size:1.8rem;color:var(--white);border-bottom:2px solid var(--blue);display:inline-block;margin-bottom:1.5rem;}
+    .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;max-width:1100px;margin:auto;}
+    .gallery-item{background:rgba(255,255,255,0.08);padding:1rem;border-radius:10px;transition:.3s;}
+    .gallery-item:hover{background:rgba(0,51,204,0.85);transform:translateY(-5px);}
+    .gallery-item img{width:100%;height:200px;object-fit:cover;border-radius:10px;}
+    .order-btn{display:inline-block;margin-top:.6rem;background:var(--blue);color:var(--white);padding:.5rem 1rem;border-radius:6px;text-decoration:none;}
+    .order-btn:hover{background:var(--red);}
+
+    footer{background:rgba(0,0,100,0.9);color:var(--white);padding:3rem 1rem;backdrop-filter:blur(4px);}
+    .footer-container{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem;}
+    .footer-contact ul{list-style:none;margin-left:60px;} 
+    .footer-contact li{margin-bottom:.75rem;font-size:.95rem;}
+    .footer-contact i{margin-right:8px;color:var(--red);} 
+    .footer-bottom{text-align:center;margin-top:2rem;font-size:.9rem;}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav-container">
+    <div class="brand"><img src="amos1.png" alt=""><span>AMOS</span> PRINTWORKS</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+          <li><a href="printing.html">Printing</a></li>
+          <li><a href="packaging.html">Packaging</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger" id="hamburger">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Customized Souvenirs</h1>
+  <p>Personalized gifts and branded souvenirs including mugs, shirts, pens, notebooks, and more — perfect for your business or events.</p>
+</section>
+
+<section class="gallery-section">
+
+  <!-- Mugs & Drinkware -->
+  <div class="gallery-group">
+    <h2>Mugs & Drinkware</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item"><img src="mug1 (1).png" alt=""><a href="https://wa.me/233547271716?text=Order%20Custom%20Mug%201" class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="mug2.png" alt=""><a href="https://wa.me/233547271716?text=Order%20Custom%20Mug%202" class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="mug3.jpg" alt=""><a href="https://wa.me/233547271716?text=Order%20Custom%20Mug%203" class="order-btn">Send Order</a></div>
+    </div>
+  </div>
+
+  <!-- Shirts & Apparel -->
+  <div class="gallery-group">
+    <h2>Shirts & Apparel</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item"><img src="shirt1.jpg" alt=""><a href="https://wa.me/233547271716?text=Order%20Shirt%201" class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="shirtnice.jpg" alt=""><a href="https://wa.me/233547271716?text=Order%20Shirt%202" class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="souvenirs2.jpg" alt=""><a href="https://wa.me/233547271716?text=Order%20Shirt%203" class="order-btn">Send Order</a></div>
+    </div>
+  </div>
+
+  <!-- Notebooks & Stationery -->
+  <div class="gallery-group">
+    <h2>Notebooks & Stationery</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item"><img src="books1.jpg" alt=""><a href="https://wa.me/233547271716?text=Order%20Notebook%201" class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="invitation1.jpg" alt=""><a href="https://wa.me/233547271716?text=Order%20Notebook%202" class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="souvenir1.jpg" alt=""><a href="https://wa.me/233547271716?text=Order%20Notebook%203" class="order-btn">Send Order</a></div>
+    </div>
+  </div>
+
+  <!-- Pens & Keyholders -->
+  <div class="gallery-group">
+    <h2>Pens & Keyholders</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item"><img src="pen1.jpg" alt=""><a href="https://wa.me/233547271716?text=Order%20Pen%201" class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="keyholder1.jpg" alt=""><a href="https://wa.me/233547271716?text=Order%20Keyholder%201" class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="pen2.jpg" alt=""><a href="https://wa.me/233547271716?text=Order%20Pen%202" class="order-btn">Send Order</a></div>
+      <div class="gallery-item"><img src="keyholder1.jpg" alt=""><a href="https://wa.me/233547271716?text=Order%20Keyholder%202" class="order-btn">Send Order</a></div>
+    </div>
+  </div>
+
+</section>
+
+<footer id="contact">
+  <div class="footer-container">
+    <div><h3><span>AMOS</span> PRINTWORKS</h3><p>Premium customized souvenirs and printing services across Ghana — ideal for businesses, weddings, and events.</p></div>
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <ul>
+        <li><i class="fa fa-map-marker-alt"></i>Shama Junction, Ghana</li>
+        <li><i class="fa fa-phone"></i>0548811716 / 0207272519</li>
+        <li><i class="fa fa-envelope"></i>info@amosprintworks.com</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2025 AMOS PRINTWORKS. All rights reserved.</div>
+</footer>
+
+<script>
+  const hamburger = document.getElementById('hamburger');
+  const navMenu = document.querySelector('nav ul');
+
+  hamburger.addEventListener('click', () => {
+    navMenu.classList.toggle('active');
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Banners & Posters | AMOS PRINTWORKS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    :root {
+      --blue: #0033cc;
+      --red: #e10600;
+      --white: #ffffff;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      color: var(--white);
+      background: url('printer1.jpg') center/cover no-repeat fixed;
+    }
+    header {
+      background: var(--white);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+    .nav-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 2rem;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.6rem;
+      color: var(--blue);
+    }
+    .brand span { color: var(--red); }
+    .brand img { height: 40px; }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+      transition: 0.3s ease;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: var(--blue);
+      font-weight: 600;
+    }
+    nav ul li a:hover { color: var(--red); }
+
+    /* Hamburger Button */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+    }
+    .hamburger div {
+      width: 25px;
+      height: 3px;
+      background: var(--blue);
+      transition: 0.3s;
+    }
+
+    /* Mobile Menu */
+    @media (max-width: 768px) {
+      nav ul {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: var(--white);
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        max-height: 0;
+        overflow: hidden;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+      }
+      nav ul.active {
+        max-height: 300px;
+        padding: 1rem;
+      }
+      nav ul li {
+        width: 100%;
+        padding: 0.75rem 1rem;
+      }
+      nav ul li a {
+        display: block;
+        width: 100%;
+      }
+      .hamburger {
+        display: flex;
+      }
+    }
+
+    .hero {
+      background: rgba(0, 0, 80, 0.7);
+      text-align: center;
+      padding: 5rem 1rem;
+      backdrop-filter: blur(3px);
+    }
+    .hero h1 { font-size: 2.3rem; margin-bottom: 1rem; }
+
+    .section-title {
+      text-align: center;
+      font-size: 1.8rem;
+      margin-top: 3rem;
+      margin-bottom: 1.5rem;
+      color: var(--white);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      max-width: 1100px;
+      margin: auto;
+      padding: 2rem 1rem 4rem;
+    }
+
+    .item {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      overflow: hidden;
+      text-align: center;
+      transition: 0.3s;
+      backdrop-filter: blur(4px);
+    }
+    .item:hover {
+      transform: translateY(-5px);
+      background: rgba(0,51,204,0.85);
+    }
+    .item img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+    .item h3 { margin: 1rem 0 0.5rem; }
+    .order-btn {
+      display: inline-block;
+      background: var(--blue);
+      color: var(--white);
+      padding: 0.5rem 1rem;
+      margin-bottom: 1rem;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .order-btn:hover { background: var(--red); }
+
+    footer {
+      background: rgba(0, 0, 100, 0.9);
+      color: var(--white);
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav-container">
+    <div class="brand">
+      <img src="amos1.png" alt="AMOS Logo">
+      <span>AMOS</span> PRINTWORKS
+    </div>
+
+    <div class="hamburger" id="hamburger">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+
+    <nav>
+      <ul id="nav-links">
+        <li><a href="#index.html">Home</a></li>
+          <li><a href="#services">Printing</a></li>
+          <li><a href="#services">Packaging</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Banners & Posters</h1>
+  <p>High-quality large format printing for all occasions — from church programs to birthdays and events.</p>
+</section>
+
+<!-- Funeral Posters -->
+<h2 class="section-title">Funeral Posters</h2>
+<section class="gallery">
+  <div class="item"><img src="Screenshot 2024-02-20 143053.png" alt="Funeral Poster 1"><h3>Classic Funeral Poster</h3><a href="https://wa.me/233548811716?text=I'm%20interested%20in%20Funeral%20Poster%20Design" class="order-btn">Order on WhatsApp</a></div>
+  <div class="item"><img src="funeraltag1.jpg" alt="Funeral Poster 2"><h3>Modern Funeral Poster</h3><a href="https://wa.me/233548811716?text=I'm%20interested%20in%20Modern%20Funeral%20Poster" class="order-btn">Order on WhatsApp</a></div>
+  <div class="item"><img src="funeral1.png" alt="Funeral Poster 3"><h3>Memorial Design</h3><a href="https://wa.me/233548811716?text=I'm%20interested%20in%20Memorial%20Poster" class="order-btn">Order on WhatsApp</a></div>
+  <div class="item"><img src="funeralshirt.jpg" alt="Funeral Poster 3"><h3>Memorial Design</h3><a href="https://wa.me/233548811716?text=I'm%20interested%20in%20Memorial%20Poster" class="order-btn">Order on WhatsApp</a></div>
+</section>
+
+<!-- Wedding Posters -->
+<h2 class="section-title">Wedding Banners</h2>
+<section class="gallery">
+  <div class="item"><img src="weddinginvite2.jpg" alt="Wedding Banner 1"><h3>Elegant Wedding Banner</h3><a href="https://wa.me/233548811716?text=I'm%20interested%20in%20Elegant%20Wedding%20Banner" class="order-btn">Order on WhatsApp</a></div>
+  <div class="item"><img src="weddinginvitebanner.png" alt="Wedding Banner 2"><h3>Modern Wedding Design</h3><a href="https://wa.me/233548811716?text=I'm%20interested%20in%20Modern%20Wedding%20Banner" class="order-btn">Order on WhatsApp</a></div>
+  <div class="item"><img src="wedding2.png" alt="Wedding Banner 3"><h3>Couple Photo Backdrop</h3><a href="https://wa.me/233548811716?text=I'm%20interested%20in%20Couple%20Backdrop" class="order-btn">Order on WhatsApp</a></div>
+</section>
+
+<!-- Event Posters -->
+<h2 class="section-title">Event Posters</h2>
+<section class="gallery">
+  <div class="item"><img src="banner6.png" alt="Eent Poster 1"><h3>Birthday Backdrop</h3><a href="https://wa.me/233548811716?text=I'm%20interested%20in%20Birthday%20Backdrop" class="order-btn">Order on WhatsApp</a></div>
+  <div class="item"><img src="banner5.png" alt="Event Poster 2"><h3>Concert Banner</h3><a href="https://wa.me/233548811716?text=I'm%20interested%20in%20Concert%20Banner" class="order-btn">Order on WhatsApp</a></div>
+  <div class="item"><img src="Screenshot 2024-02-20 143053.png" alt="Event Poster 3"><h3>Corporate Event Poster</h3><a href="https://wa.me/233548811716?text=I'm%20interested%20in%20Corporate%20Event%20Poster" class="order-btn">Order on WhatsApp</a></div>
+</section>
+
+<footer>
+  <div class="footer-bottom">&copy; 2025 AMOS PRINTWORKS. All Rights Reserved.</div>
+</footer>
+
+<script>
+  const hamburger = document.getElementById('hamburger');
+  const navLinks = document.getElementById('nav-links');
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+</script>
+
+</body>
+</html>

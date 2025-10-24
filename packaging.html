@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMOS PRINTWORKS | Bellins Creations (Packaging & Souvenirs)</title>
+  <meta name="description" content="Custom packaging, souvenirs, and branding by Bellins Creations — a branch of AMOS PRINTWORKS based in Shama Junction, Ghana.">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <style>
+    :root {
+      --blue: #0033cc;
+      --red: #e10600;
+      --white: #ffffff;
+      --gray: #f5f6fa;
+      --dark: #222;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--white);
+      background: url('printer1.jpg') center/cover no-repeat fixed;
+      background-attachment: fixed;
+    }
+
+    header {
+      background: var(--white);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 2rem;
+      position: relative;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.6rem;
+      color: var(--blue);
+      text-transform: uppercase;
+    }
+
+    .brand span { color: var(--red); }
+    .brand img { height: 40px; border-radius: 6px; }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: var(--blue);
+      font-weight: 600;
+    }
+
+    nav ul li a:hover { color: var(--red); }
+
+    /* Hamburger styles */
+    .hamburger {
+      display: none;
+      font-size: 1.8rem;
+      color: var(--blue);
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: rgba(255,255,255,0.95);
+        width: 220px;
+        text-align: right;
+        padding: 1rem;
+        display: none;
+      }
+      nav ul.active { display: block; }
+      nav ul li { margin: 1rem 0; }
+      .hamburger { display: block; }
+    }
+
+    .hero {
+      background: rgba(0, 0, 80, 0.7);
+      text-align: center;
+      padding: 6rem 1rem;
+      backdrop-filter: blur(4px);
+    }
+
+    .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+    .hero p { max-width: 700px; margin: auto; color: #ddd; }
+
+    .service-details {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 5rem 1rem;
+      text-align: center;
+      backdrop-filter: blur(5px);
+    }
+
+    .service-details h2 {
+      color: var(--white);
+      font-size: 1.8rem;
+      margin-bottom: 2rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    a.card-link { text-decoration: none; }
+
+    .card {
+      background: rgba(255,255,255,0.1);
+      padding: 2rem;
+      border-radius: 16px;
+      transition: 0.3s;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      background: rgba(0,51,204,0.85);
+    }
+
+    .card i { font-size: 2.5rem; color: var(--white); margin-bottom: 1rem; }
+    .card h3 { color: var(--white); margin-bottom: 0.75rem; }
+    .card p { color: #eee; font-size: 0.95rem; line-height: 1.6; }
+
+    footer {
+      background: rgba(0, 0, 100, 0.9);
+      color: var(--white);
+      padding: 3rem 1rem;
+      backdrop-filter: blur(4px);
+    }
+
+    .footer-container {
+      max-width: 1100px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .footer-contact ul { list-style: none; margin-left: 60px; }
+    .footer-contact li { margin-bottom: 0.75rem; font-size: 0.95rem; }
+    .footer-contact i { margin-right: 8px; color: var(--red); }
+    .footer-bottom { text-align: center; margin-top: 2rem; font-size: 0.9rem; opacity: 0.9; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <div class="brand">
+        <img src="amos1.png" alt="AMOS PRINTWORKS Logo">
+        <span>AMOS</span> PRINTWORKS
+      </div>
+      <div class="hamburger"><i class="fas fa-bars"></i></div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="printing.html">Printing</a></li>
+          <li><a href="packaging.html">Packaging</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Bellins Creations — Packaging & Souvenirs</h1>
+    <p>We create beautifully crafted packaging, souvenirs, and branded products that elevate your business and events.</p>
+  </section>
+
+  <section class="service-details">
+    <h2>Our Packaging & Branding Solutions</h2>
+    <div class="cards">
+
+      <a href="souvenir-packaging.html" class="card-link">
+        <div class="card">
+          <i class="fa-solid fa-gift"></i>
+          <h3>Souvenir Packaging</h3>
+          <p>Personalized souvenir boxes and branded items for weddings, birthdays, and corporate gifts.</p>
+        </div>
+      </a>
+
+      <a href="custom-boxes.html" class="card-link">
+        <div class="card">
+          <i class="fa-solid fa-box"></i>
+          <h3>Custom Boxes</h3>
+          <p>High-quality printed boxes for retail, cosmetics, and corporate product packaging.</p>
+        </div>
+      </a>
+
+      <a href="branded-bags.html" class="card-link">
+        <div class="card">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <h3>Branded Bags</h3>
+          <p>Durable and elegant branded paper and fabric bags for your business promotions.</p>
+        </div>
+      </a>
+
+      <a href="customized-souvenirs.html" class="card-link">
+        <div class="card">
+          <i class="fa-solid fa-mug-hot"></i>
+          <h3>Customized Souvenirs</h3>
+          <p>Mugs, pens, t-shirts, notebooks, and more — all customized with your logo and style.</p>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h3><span>AMOS</span> PRINTWORKS</h3>
+        <p>Bellins Creations — your trusted source for premium packaging and souvenir solutions in Ghana.</p>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <ul>
+          <li><i class="fa fa-map-marker-alt"></i>Shama Junction, Ghana</li>
+          <li><i class="fa fa-phone"></i>0548811716 / 0207272519</li>
+          <li><i class="fa fa-envelope"></i>info@amosprintworks.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      &copy; 2025 AMOS PRINTWORKS. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const navMenu = document.querySelector('nav ul');
+    hamburger.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>
